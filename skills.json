@@ -1,0 +1,9 @@
+{
+  "name": "loomcraft-skills",
+  "version": "1.0.0",
+  "description": "Agent Skills for loomcraft — ticket crafting and testing patterns",
+  "skills": [
+    "loomcrafthq/skills/ticket-craft",
+    "loomcrafthq/skills/testing-patterns"
+  ]
+}
